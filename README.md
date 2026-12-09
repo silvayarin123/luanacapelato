@@ -1,6 +1,5 @@
 # Luana Capelato · Estética facial
 
-Site e página de bio (link do Instagram @luanacapelato), publicados no Vercel.
+Página de links da bio do Instagram (@luanacapelato), publicada no Vercel.
 
-- `index.html` + `site-luana.css`: site principal
-- `bio.html`: página de links da bio (fontes e fotos embutidas)
+- `index.html`: a página inteira, com fontes e fotos embutidas.
